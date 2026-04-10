@@ -6,6 +6,10 @@ Java + Springboot + PostgreSQL 的AI一体化工作台
 
 一个功能全面的AI赋能的个人工作台，集成了生产力工具、通讯、存储、AI助手和系统监控等多个维度的功能。
 
+抓了一只鱼皮做产品经理 进行答疑解惑 (驱动模型 GLM4.7)
+
+鱼皮.skill 的项目 https://github.com/liyupi/yupi-skill
+
 ## 主要功能
 
 ### 📝 个人生产力工具
